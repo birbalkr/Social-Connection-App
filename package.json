@@ -1,0 +1,19 @@
+{
+  "name": "social-connection-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birbalkr/Social-Connection-App.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/birbalkr/Social-Connection-App/issues"
+  },
+  "homepage": "https://github.com/birbalkr/Social-Connection-App#readme"
+}
