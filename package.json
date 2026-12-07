@@ -3,7 +3,16 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client",
+    "mobile"
+  ],
   "scripts": {
+    "dev": "concurrently -k -n server,client,mobile \"npm run dev -w server\" \"npm run dev -w client\" \"npm run dev -w mobile\"",
+    "dev:web": "concurrently -k -n server,client \"npm run dev -w server\" \"npm run dev -w client\"",
+    "start": "npm run start -w server",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -15,5 +24,8 @@
   "bugs": {
     "url": "https://github.com/birbalkr/Social-Connection-App/issues"
   },
-  "homepage": "https://github.com/birbalkr/Social-Connection-App#readme"
+  "homepage": "https://github.com/birbalkr/Social-Connection-App#readme",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
 }
